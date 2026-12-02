@@ -74,7 +74,7 @@ cv:
         end_date: 2019-10
         summary: Architect and hands-on lead of the analytics and ML data platform for the IQ Option fintech product.
         highlights:
-          - Built a distributed event analytics platform with reliable delivery, deduplication and consistency checks; this platform and the later one at Eidolon handled thousands of events per second (peaks of tens of thousands) on tens of TB of hot data.
+          - Built a distributed event analytics platform with reliable delivery, deduplication and consistency checks; this platform and the later one at Eidolon handled thousands of events per second (peaks of tens of thousands) on hundreds of TB of hot data.
           - Cut recurring reports from tens of minutes to seconds with pre-aggregation, partitioning and query plan optimization.
           - Led ML systems on the platform, covering paying-user prediction for ad spend, fraud detection and trading news recommendations.
           - Built real-time analytics infrastructure with Scala and Akka and pipelines with Python, Scala and Postgres.

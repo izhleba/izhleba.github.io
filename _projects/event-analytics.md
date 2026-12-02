@@ -11,7 +11,7 @@ card_paragraphs:
   - "Focused on reliable event delivery, deduplication, and fast analytical queries. Led the ML systems built on top of the platform: predicting which new users will become paying customers to optimize ad spend, fraud detection, and trading news recommendations."
 card_highlights:
   - label: "Key results"
-    text: "Cut recurring report time from tens of minutes to seconds · Sustained 1,000s of events/sec (peaks of 10,000s) on tens of TB of hot data"
+    text: "Cut recurring report time from tens of minutes to seconds · Sustained 1,000s of events/sec (peaks of 10,000s) on hundreds of TB of hot data"
 card_image: /assets/img/event-analytics-architecture.jpg
 card_image_alt: "Event analytics platform architecture diagram"
 card_focus: "Distributed Systems · Data Engineering · Applied ML · System Architecture"
@@ -34,7 +34,7 @@ The collected data also became the foundation for production machine learning sy
 The platforms operated at substantial scale:
 
 - **Thousands of events per second**, with peaks reaching tens of thousands.
-- **Tens of terabytes of hot data** and hundreds of terabytes of historical data.
+- **Hundreds of terabytes of hot data**, plus long-term historical data.
 - Distributed, multi-server infrastructure designed for horizontal scaling.
 
 Both platforms have continued operating and evolving beyond my original development work.
